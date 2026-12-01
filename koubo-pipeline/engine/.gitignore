@@ -1,0 +1,9 @@
+node_modules/
+out/
+.DS_Store
+__pycache__/
+# 每期的母版、素材、抠像、转录都是工作副本，不进 git
+public/*
+!public/fonts/
+# 用户自己的风格
+my-style.json

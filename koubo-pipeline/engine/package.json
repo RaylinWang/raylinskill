@@ -1,0 +1,27 @@
+{
+  "name": "koubo-engine",
+  "version": "2.0.0",
+  "private": true,
+  "description": "koubo-pipeline 的渲染引擎：竖屏口播动效 1–10 号（Remotion）",
+  "scripts": {
+    "studio": "remotion studio src/Root.tsx",
+    "validate": "node scripts/validate.mjs",
+    "render": "node scripts/validate.mjs --strict && remotion render src/Root.tsx Main out/final.mp4",
+    "stills": "node scripts/stills.mjs",
+    "styles": "node scripts/style_options.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.486",
+    "@remotion/cli": "4.0.486",
+    "@remotion/media-utils": "4.0.486",
+    "@remotion/renderer": "4.0.486",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.486"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.5.0"
+  }
+}

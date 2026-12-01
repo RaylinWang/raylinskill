@@ -1,0 +1,78 @@
+{
+  "master": "master.mp4",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 60.0,
+  "transcript": "master.json",
+  "theme": "red-cream",
+  "scenes": [
+    {
+      "type": "fx", "fx": 1, "start": 0.2, "end": 4.6,
+      "lines": ["AI 剪口播", "我只用这 3 招"]
+    },
+    {
+      "type": "fx", "fx": 2, "start": 5.0, "end": 9.4,
+      "face": { "xPct": 52, "yPct": 47, "hPct": 22, "headTopPct": 26 },
+      "icons": [
+        { "src": "icons/bulb.png", "atSec": 0.5 },
+        { "src": "icons/brain.png", "atSec": 1.6 },
+        { "src": "icons/clapper.png", "atSec": 2.7 }
+      ]
+    },
+    {
+      "type": "fx", "fx": 3, "start": 9.6, "end": 13.4,
+      "src": "shots/app-window.png",
+      "face": { "xPct": 52, "yPct": 47, "hPct": 22, "headTopPct": 26 },
+      "cutout": { "prefix": "cutout/s3_" }
+    },
+    {
+      "type": "fx", "fx": 4, "start": 13.6, "end": 18.6,
+      "items": [
+        { "text": "找 10 个对标账号", "atSec": 0.4 },
+        { "text": "拆 3 条爆款结构", "atSec": 1.6 },
+        { "text": "写第一版脚本", "atSec": 2.8 }
+      ]
+    },
+    {
+      "type": "fx", "fx": 5, "start": 18.8, "end": 23.0,
+      "face": { "xPct": 52, "yPct": 47, "hPct": 22, "headTopPct": 26 },
+      "label": "这条视频的播放", "value": 128640,
+      "badge": { "text": "涨粉 +3,210", "atSec": 2.1 }
+    },
+    {
+      "type": "fx", "fx": 6, "start": 23.2, "end": 28.0,
+      "title": "一条口播的结构",
+      "items": [
+        { "text": "人物", "atSec": 0.8, "xPct": 55, "yPct": 38 },
+        { "text": "标题条", "atSec": 1.4, "xPct": 50, "yPct": 74 },
+        { "text": "字幕", "atSec": 2.0, "xPct": 50, "yPct": 86 }
+      ],
+      "footer": { "text": "一条口播，拆开就这三层", "atSec": 2.7 }
+    },
+    {
+      "type": "fx", "fx": 7, "start": 28.2, "end": 32.4,
+      "cards": [
+        { "src": "shots/tool-a.png" }, { "src": "shots/tool-b.png" }, { "src": "shots/tool-c.png" },
+        { "src": "shots/tool-d.mp4", "pos": "50% 40%" }, { "src": "shots/tool-e.png" }
+      ],
+      "select": 3, "name": "工具 D"
+    },
+    {
+      "type": "fx", "fx": 8, "start": 32.6, "end": 38.0,
+      "src": "shots/plugins.mp4",
+      "cutout": { "prefix": "cutout/s8_" },
+      "side": "left", "label": "插件"
+    },
+    {
+      "type": "fx", "fx": 9, "start": 38.2, "end": 43.0,
+      "src": "shots/phone-recording.mp4",
+      "face": { "xPct": 52, "yPct": 47, "hPct": 22, "headTopPct": 26 }
+    },
+    {
+      "type": "fx", "fx": 10, "start": 43.2, "end": 47.0,
+      "face": { "xPct": 52, "yPct": 47, "hPct": 22, "headTopPct": 26 },
+      "lines": [{ "text": "说好的一键成片呢", "atSec": 0.6 }, { "text": "结果改了八遍", "atSec": 1.8 }]
+    }
+  ]
+}

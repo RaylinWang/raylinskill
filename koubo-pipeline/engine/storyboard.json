@@ -1,0 +1,10 @@
+{
+  "master": "master.mp4",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 10.0,
+  "transcript": "master.json",
+  "theme": "red-cream",
+  "scenes": []
+}
